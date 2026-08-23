@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Tanvi-Analytics Hub</title>
+  <meta name="description" content="Data Analytics and Visualization Platform">
+
+  <!-- Favicons -->
+  <link href="static/img/favicon.png" rel="icon">
+  <link href="static/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300;1,400;1,500;1,600;1,700;1,800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Jost:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="static/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="static/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="static/vendor/aos/aos.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="static/css/main.css" rel="stylesheet">
+</head>
+
+<body class="index-page">
+
+  <!-- Navigation Bar -->
+  <header id="header" class="header d-flex align-items-center fixed-top">
+    <div class="container-fluid container-xl position-relative d-flex align-items-center justify-content-between">
+
+      <a href="index.html" class="logo d-flex align-items-center">
+        <h1 class="sitename">Analytics Hub</h1>
+      </a>
+
+      <nav id="navmenu" class="navmenu">
+        <ul>
+          <li><a href="#hero" class="active">Home</a></li>
+          <li><a href="#dashboard">Dashboard</a></li>
+          <li><a href="#story">Story</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </nav>
+
+    </div>
+  </header>
+
+  <main class="main">
+
+    <!-- Hero / Home Section -->
+    <section id="hero" class="hero section dark-background d-flex align-items-center py-5" style="padding-top: 120px !important;">
+      <div class="container">
+        <div class="row gy-4 justify-content-between align-items-center">
+          <div class="col-lg-8 d-flex flex-column justify-content-center" data-aos="fade-up">
+            <h1>AI Career Pulse: Decoding the AI Job Market</h1>
+            <p class="lead text-light">An interactive data visualization analyzing trends, salary benchmarks, and skill demand in the AI landscape.</p>
+            <div class="d-flex gap-3 mt-3">
+              <a href="#dashboard" class="btn btn-primary px-4 py-2">Explore Dashboard</a>
+              <a href="#story" class="btn btn-outline-light px-4 py-2">Read Data Story</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dashboard Section (Contains Active Tableau Visualization) -->
+    <section id="dashboard" class="dashboard section light-background py-5" style="padding-top: 100px !important;">
+      <div class="container section-title text-center mb-4" data-aos="fade-up">
+        <h2>Interactive Dashboard</h2>
+        <p>Interact with the Tableau dashboard below to filter and analyze the data.</p>
+      </div>
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+        <div class="row justify-content-center">
+          <div class="col-12">
+            
+            <!-- TABLEAU EMBED CONTAINER -->
+            <div class='tableauPlaceholder' id='viz1787427999865' style='position: relative'><noscript><a href='#'><img alt='AI Job Market Overview ' src='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;AI&#47;AI_Career_Pulse_Decoding_AI_Job_Market_Tanvi&#47;AIJobMarketOverview&#47;1_rss.png' style='border: none' /></a></noscript><object class='tableauViz'  style='display:none;'><param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' /> <param name='embed_code_version' value='3' /> <param name='site_root' value='' /><param name='name' value='AI_Career_Pulse_Decoding_AI_Job_Market_Tanvi&#47;AIJobMarketOverview' /><param name='tabs' value='no' /><param name='toolbar' value='yes' /><param name='static_image' value='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;AI&#47;AI_Career_Pulse_Decoding_AI_Job_Market_Tanvi&#47;AIJobMarketOverview&#47;1.png' /> <param name='animate_transition' value='yes' /><param name='display_static_image' value='yes' /><param name='display_spinner' value='yes' /><param name='display_overlay' value='yes' /><param name='display_count' value='yes' /><param name='language' value='en-US' /></object></div>                <script type='text/javascript'>                    var divElement = document.getElementById('viz1787427999865');                    var vizElement = divElement.getElementsByTagName('object')[0];                    if ( divElement.offsetWidth > 800 ) { vizElement.style.width='100%';vizElement.style.height=(divElement.offsetWidth*0.75)+'px';} else if ( divElement.offsetWidth > 500 ) { vizElement.style.width='100%';vizElement.style.height=(divElement.offsetWidth*0.75)+'px';} else { vizElement.style.width='100%';vizElement.style.height='1827px';}                     var scriptElement = document.createElement('script');                    scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';                    vizElement.parentNode.insertBefore(scriptElement, vizElement);                </script>
+            <!-- END TABLEAU EMBED CONTAINER -->
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Story Section -->
+    <!-- Story Section -->
+    <section id="story" class="story section py-5" style="padding-top: 100px !important;">
+      <div class="container section-title text-center mb-5" data-aos="fade-up">
+        <h2>Data Story</h2>
+        <p>Key findings, methodologies, and analytical story details.</p>
+      </div>
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+        <div class="row justify-content-center">
+          <div class="col-lg-8 text-center">
+            <div class="p-4 border rounded bg-white shadow-sm">
+              <i class="bi bi-file-earmark-pdf fs-1 text-primary mb-3"></i>
+              <h4>AI Job Market Research Paper & Story</h4>
+              <p class="text-muted">
+                Explore the complete analytical narrative, methodology, and key takeaways from our job market study.
+              </p>
+              
+              <!-- DIRECT DOCUMENT LINK -->
+              <a href="static/docs/AI_Job_Market_Story.pdf" target="_blank" class="btn btn-primary mt-2 px-4 py-2">
+                <i class="bi bi-download me-2"></i>View & Download Story (PDF)
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section light-background py-5" style="padding-top: 100px !important;">
+      <div class="container section-title text-center mb-5" data-aos="fade-up">
+        <h2>Contact</h2>
+        <p>Get in touch for questions or analytical insights.</p>
+      </div>
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+        <div class="row justify-content-center text-center gy-4">
+          
+          <div class="col-md-4">
+            <div class="p-3 border rounded bg-white shadow-sm h-100">
+              <i class="bi bi-geo-alt fs-2 text-primary"></i>
+              <h4 class="mt-2">Location</h4>
+              <p class="text-muted mb-0">Kolhapur, Maharashtra, India - 416234</p>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="p-3 border rounded bg-white shadow-sm h-100">
+              <i class="bi bi-telephone fs-2 text-primary"></i>
+              <h4 class="mt-2">Phone</h4>
+              <p class="text-muted mb-0"><a href="tel:+918600392591">+91 8600 3925 91</a></p>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="p-3 border rounded bg-white shadow-sm h-100">
+              <i class="bi bi-envelope fs-2 text-primary"></i>
+              <h4 class="mt-2">Email</h4>
+              <p class="text-muted mb-0"><a href="mailto:tsadupatil2004@gmail.com">tsadupatil2004@gmail.com</a></p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer id="footer" class="footer border-top py-4">
+    <div class="container text-center">
+      <p class="mb-0">© 2026 Tanvi Sambhaji Sadupatil. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Scroll Top Button -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Minimal Essential JS Files -->
+  <script src="static/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="static/vendor/aos/aos.js"></script>
+  <script src="static/js/main.js"></script>
+
+</body>
+</html>
