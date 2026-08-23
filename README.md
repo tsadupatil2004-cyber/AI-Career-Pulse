@@ -71,7 +71,7 @@ Data Collection
                                       └─► Tableau Public Publishing
                                             └─► Flask Web Integration
                                                   └─► Insights & Career Analysis
-
+```
 
 #### 🎯 Project Structure
 
@@ -107,7 +107,7 @@ AI-Career-Pulse/
     ├── Tableau_public_1.png
     ├── Tableau_public_2.png
     └── Flask website screenshots
-
+```
 #### 🚀 Future Scope
 
 Integrating real-time job-market APIs.
